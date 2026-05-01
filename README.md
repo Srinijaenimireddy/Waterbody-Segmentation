@@ -41,10 +41,10 @@ Download `Run3_partial_focal_25epoch_best.pth` from Google Drive:
 
 🔗 **[Download Model Weights](<https://drive.google.com/file/d/1xmX_bfbGYrevnSK5PPYPQgUKxwvTTD7R/view?usp=sharing>)**
 
-Place it in the `model/` folder:
+Place it in the `Model/` folder:
 ```
 water-body-segmentation/
-└── model/
+└── Model/
     └── Run3_partial_focal_25epoch_best.pth
 ```
 
