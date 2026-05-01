@@ -85,8 +85,8 @@ Open in browser:
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/srinijaenimireddy/water-body-segmentation.git
-cd water-body-segmentation
+git clone https://github.com/srinijaenimireddy/Waterbody-Segmentation.git
+cd Waterbody-Segmentation
 
 # 2. Download model weights and place in model/ folder
 
