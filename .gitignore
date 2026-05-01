@@ -1,0 +1,12 @@
+*.pth
+*.pt
+__pycache__/
+*.pyc
+.env
+*.egg-info/
+dist/
+build/
+.DS_Store
+model/*.pth
+inputs/
+outputs/
