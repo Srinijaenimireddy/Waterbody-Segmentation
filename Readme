@@ -25,13 +25,11 @@ water-body-segmentation/
 │   ├── model.py          ← Model loading and inference
 │   ├── utils.py          ← Patch-based inference pipeline
 │   ├── Exceptions.py     ← Custom validation exception
-├── model/                ← Place .pth file here
+├── Model/                ← Place .pth file here
 ├── inputs/               ← Saved input images (auto created)
 ├── outputs/              ← Saved predicted masks (auto created)
 ├── Dockerfile
 ├── requirements.txt
-├── SETUP.md
-├── LIMITATIONS.md
 └── .gitignore
 ```
 
